@@ -24,6 +24,22 @@ IMPERIAL IPU explores a specialized computing architecture for trustworthy agent
 ## Investor and research partnerships
 We welcome conversations with semiconductor engineering partners, research institutions and investors interested in the feasibility of agent-native computing. Potential use cases include governed enterprise automation and secure AI infrastructure.
 
+
+## Enterprise research documentation
+
+| Document | Purpose |
+|---|---|
+| [Investor & Strategic Partner Brief](docs/INVESTOR-BRIEF.md) | Investment thesis, candidate markets and partnership opportunities |
+| [Enterprise Architecture](docs/ENTERPRISE-ARCHITECTURE.md) | Public conceptual architecture and governance boundaries |
+| [Roadmap & Evidence Gates](docs/ROADMAP.md) | Milestones, acceptance criteria and proposed metrics |
+| [Security Policy](SECURITY.md) | Responsible disclosure |
+| [Intellectual Property Notice](IP-NOTICE.md) | Rights and confidentiality |
+| [External Engagement](CONTRIBUTING.md) | Guidelines for research and partnership inquiries |
+
+For nonconfidential partnership inquiries: [Founder profile](https://github.com/oromaskevic23-cmd).
+
+Enterprise is the intended design and documentation standard, not a certification or claim of production readiness.
+
 ## Status and disclosure
 Research-stage initiative. No manufactured processor, demonstrated silicon performance, granted patent, market superiority or commercial availability is claimed. Concept imagery is artistic visualization, not a technical die photograph. The detailed implementation, unpublished research and patent-sensitive materials are excluded from this public repository.
 
