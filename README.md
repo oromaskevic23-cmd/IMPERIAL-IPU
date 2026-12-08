@@ -49,3 +49,7 @@ Architecture before implementation. Evidence before claims.
 Founder · Owner · CEO, IMPERIAL Core
 
 © 2026. All rights reserved. No open-source license is granted by this repository.
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
